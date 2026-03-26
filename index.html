@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Inventario POO</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        padding: 20px;
+    }
+    h2 {
+        color: #333;
+    }
+    input, button {
+        padding: 5px;
+        margin: 5px 0;
+    }
+    button {
+        cursor: pointer;
+    }
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+    li {
+        background: #fff;
+        margin: 5px 0;
+        padding: 10px;
+        border-radius: 5px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    img {
+        margin-left: 10px;
+    }
+    .carrito {
+        margin-top: 20px;
+        background: #e0ffe0;
+        padding: 10px;
+        border-radius: 5px;
+    }
+    .btn-group button {
+        margin-left: 5px;
+    }
+</style>
+</head>
+<body>
+
+<h2>Alta de Producto</h2>
+<input id="nombre" placeholder="Nombre">
+<input id="cantidad" type="number" placeholder="Cantidad">
+<input id="precio" type="number" placeholder="Precio">
+<input id="imagen" placeholder="URL Imagen">
+<button onclick="agregarProducto()">Agregar</button>
+
+<h2>Inventario</h2>
+<ul id="lista"></ul>
+
+<h2>Carrito de Compras</h2>
+<ul id="carrito-lista"></ul>
+<p>Total: $<span id="total">0</span></p>
+<button onclick="vender()">Vender</button>
+
+<script src="script.js"></script>
+</body>
+</html>
